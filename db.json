@@ -1,0 +1,124 @@
+{
+  "livros": [
+    {
+      "id": "1",
+      "titulo": "Dom Casmurro",
+      "autor": "Machado de Assis",
+      "resumo": "Bentinho relembra sua juventude e investiga o ciúme que sente de Capitu em um clássico da literatura brasileira.",
+      "preco": 49.90,
+      "categoria": "Romance",
+      "capa": "https://placehold.co",
+      "estoque": 5
+    },
+    {
+      "id": "2",
+      "titulo": "Orgulho e Preconceito",
+      "autor": "Jane Austen",
+      "resumo": "Elizabeth Bennet e o Sr. Darcy enfrentam diferenças sociais e julgamentos precipitados na Inglaterra do século XIX.",
+      "preco": 54.90,
+      "categoria": "Romance",
+      "capa": "https://placehold.co",
+      "estoque": 4
+    },
+    {
+      "id": "3",
+      "titulo": "A Hora da Estrela",
+      "autor": "Clarice Lispector",
+      "resumo": "A história de Macabéa, uma jovem datilógrafa nordestina tentando sobreviver no Rio de Janeiro.",
+      "preco": 39.90,
+      "categoria": "Romance",
+      "capa": "https://placehold.co",
+      "estoque": 0
+    },
+    {
+      "id": "4",
+      "titulo": "Capitães da Areia",
+      "autor": "Jorge Amado",
+      "resumo": "O cotidiano de um grupo de meninos abandonados que vivem em um trapiche nas ruas de Salvador.",
+      "preco": 44.50,
+      "categoria": "Romance",
+      "capa": "https://placehold.co",
+      "estoque": 6
+    },
+    {
+      "id": "5",
+      "titulo": "O Senhor dos Anéis: A Sociedade do Anel",
+      "autor": "J.R.R. Tolkien",
+      "resumo": "Frodo Bolseiro inicia uma jornada épica pela Terra-média para destruir o Um Anel antes que Sauron o recupere.",
+      "preco": 89.90,
+      "categoria": "Fantasia",
+      "capa": "https://placehold.co",
+      "estoque": 7
+    },
+    {
+      "id": "6",
+      "titulo": "O Hobbit",
+      "autor": "J.R.R. Tolkien",
+      "resumo": "Bilbo Bolseiro é convidado pelo mago Gandalf para acompanhar treze anões em busca de um tesouro guardado por Smaug.",
+      "preco": 64.90,
+      "categoria": "Fantasia",
+      "capa": "https://placehold.co",
+      "estoque": 3
+    },
+    {
+      "id": "7",
+      "titulo": "O Nome do Vento",
+      "autor": "Patrick Rothfuss",
+      "resumo": "Kvothe narra sua trajetória de criança prodígio a mago lendário em busca da verdade sobre o Chandriano.",
+      "preco": 79.90,
+      "categoria": "Fantasia",
+      "capa": "https://placehold.co",
+      "estoque": 0
+    },
+    {
+      "id": "8",
+      "titulo": "Duna",
+      "autor": "Frank Herbert",
+      "resumo": "Em Arrakis, o planeta desértico fonte da especiaria melange, Paul Atreides enfrenta intrigas políticas e profecias.",
+      "preco": 94.90,
+      "categoria": "Fantasia",
+      "capa": "https://placehold.co",
+      "estoque": 5
+    },
+    {
+      "id": "9",
+      "titulo": "Código Limpo",
+      "autor": "Robert C. Martin",
+      "resumo": "Princípios, padrões e boas práticas para escrever código legível, testável e fácil de manter.",
+      "preco": 119.90,
+      "categoria": "Tecnologia",
+      "capa": "https://placehold.co",
+      "estoque": 8
+    },
+    {
+      "id": "10",
+      "titulo": "O Programador Pragmático",
+      "autor": "Andrew Hunt",
+      "resumo": "Dicas práticas de carreira, arquitetura e mentalidade para evoluir no desenvolvimento de software moderno.",
+      "preco": 109.90,
+      "categoria": "Tecnologia",
+      "capa": "https://placehold.co",
+      "estoque": 4
+    },
+    {
+      "id": "11",
+      "titulo": "Entendendo Algoritmos",
+      "autor": "Aditya Y. Bhargava",
+      "resumo": "Guia ilustrado para aprender estruturas de dados, busca binária, recursão e grafos de forma intuitiva.",
+      "preco": 74.90,
+      "categoria": "Tecnologia",
+      "capa": "https://placehold.co",
+      "estoque": 6
+    },
+    {
+      "id": "12",
+      "titulo": "Arquitetura Limpa",
+      "autor": "Robert C. Martin",
+      "resumo": "Como estruturar sistemas de software desacoplados, escaláveis e independentes de frameworks.",
+      "preco": 99.90,
+      "categoria": "Tecnologia",
+      "capa": "https://placehold.co",
+      "estoque": 2
+    }
+  ]
+}
